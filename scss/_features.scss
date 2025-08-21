@@ -1,0 +1,12 @@
+.features {
+  padding: 2rem $spacing;
+  &__grid {
+    display: grid;
+    gap: $spacing;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+}
+
+.card {
+  @include card;
+}

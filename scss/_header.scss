@@ -1,0 +1,31 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: $spacing;
+  background: $secondary-color;
+
+  &__nav ul {
+    list-style: none;
+    display: flex;
+    gap: $spacing;
+    margin: 0;
+    padding: 0;
+  }
+
+  &__toggle {
+    display: none;
+    font-size: 2rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+
+  @include respond(mobile) {
+    &__nav {
+      display: none;
+      &.active { display: block; }
+    }
+    &__toggle { display: block; }
+  }
+}

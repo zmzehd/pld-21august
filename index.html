@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlowNote - Smart Note App</title>
+  <link rel="stylesheet" href="scss/main.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__logo">FlowNote</div>
+    <nav class="header__nav" id="nav-menu">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="header__toggle" id="nav-toggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <h1 class="hero__title">Organize Your Notes Smarter</h1>
+      <p class="hero__desc">FlowNote helps you capture and manage ideas effortlessly.</p>
+      <a href="#contact" class="btn hero__cta">Get Started</a>
+    </section>
+
+    <section id="features" class="features">
+      <h2>Features</h2>
+      <div class="features__grid">
+        <div class="card feature">
+          <img src="images/facebook.png" alt="Cloud sync">
+          <h3>Cloud Sync</h3>
+          <p>Access your notes anywhere, anytime.</p>
+        </div>
+        <div class="card feature">
+          <img src="images/instagram.png" alt="Organization">
+          <h3>Smart Organization</h3>
+          <p>Tags and folders keep everything in place.</p>
+        </div>
+        <div class="card feature">
+          <img src="images/whatsapp.png" alt="Collaboration">
+          <h3>Collaboration</h3>
+          <p>Share and edit with your team in real time.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+      <h2>What Our Users Say</h2>
+      <div class="slider" id="testimonial-slider" aria-label="User Testimonials">
+        <div class="slide">
+          <img src="images/user (1).png" alt="User 1">
+          <blockquote>"FlowNote transformed my workflow!"</blockquote>
+          <p>- Alice</p>
+        </div>
+        <div class="slide">
+          <img src="images/user (2).png" alt="User 2">
+          <blockquote>"I can finally keep track of all my ideas."</blockquote>
+          <p>- Bob</p>
+        </div>
+        <div class="slide">
+          <img src="images/user.png" alt="User 3">
+          <blockquote>"Best note app I've ever used."</blockquote>
+          <p>- Carol</p>
+        </div>
+      </div>
+      <button id="prev-btn" aria-label="Previous testimonial">‹</button>
+      <button id="next-btn" aria-label="Next testimonial">›</button>
+      <div id="dots" class="slider-dots"></div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact Us</h2>
+      <form id="contact-form">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <button type="submit" class="btn">Send</button>
+      </form>
+      <p id="form-message" class="form-message" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> FlowNote. All rights reserved.</p>
+    <div class="footer__social">
+      <a href="#">Twitter</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">GitHub</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
